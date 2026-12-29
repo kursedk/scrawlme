@@ -1,0 +1,18 @@
+Problem Statement – ScrawlMe
+
+ScrawlMe is an online drawing and guessing game that lets friends play together from anywhere. The idea is to make it easy for anyone to join a game, whether they’re using a phone, tablet, or computer.
+
+Players can create a room and invite friends using a unique code or shareable link. Once everyone joins, they take turns drawing words while the rest of the group tries to guess them. The faster someone guesses correctly, the more points they earn.
+
+The game should work across popular browsers, including Safari and privacy-focused browsers, with no downloads or sign-ups required.
+
+How the Game Works
+
+1.Enter a nickname** – Players choose a name to use in the game.
+2.Create or join a room** – Start a room or enter a friend’s room code.
+3.Invite friends** – Share the room code or link with the group.
+4.Start playing** – The host starts the game once everyone is ready.
+5.Draw and guess** – One player draws a word while everyone else guesses in real time.
+6.Earn points** – Correct guesses earn points based on how quickly they’re made.
+7.Take turns** – Players rotate until everyone has had a chance to draw.
+8.See the results** – The leaderboard shows the winner, and the group can play again.
